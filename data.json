@@ -89,6 +89,13 @@
       "amount": 0.0089,
       "price": 500.00
     }
+    {
+      "date": "29.11.2026",
+      "type": "Kauf",
+      "asset": "Bitcoin",
+      "amount": 0.0089,
+      "price": 500.00
+    }
   ],
   "chartData": [
     {
@@ -121,7 +128,7 @@
     },
     {
       "month": "Nov",
-      "value": 2800
+      "value": 3300
     }
   ]
 }
