@@ -2,11 +2,11 @@
   "goal": 100000,
   "startCapital": 1000,
   "monthlyBudget": 500,
-  "contributedCapital": 5000,
-  "lastUpdate": "November 2026",
+  "contributedCapital": 5500,
+  "lastUpdate": "Dezember 2026",
   "heroDescription": "Öffentlich dokumentierter Vermögensaufbau mit Fokus auf Marktzyklen, antizyklisches Denken und rationale Entscheidungen im echten Markt.",
   "marketPrices": {
-    "Bitcoin": 54507
+    "Bitcoin": 44469
   },
   "allocations": [
     {
@@ -95,6 +95,13 @@
       "asset": "Bitcoin",
       "amount": 0.0092,
       "price": 500.00
+    },
+    {
+      "date": "05.12.2026",
+      "type": "Kauf",
+      "asset": "Bitcoin",
+      "amount": 0.022487,
+      "price": 1000.00
     }
   ],
   "chartData": [
@@ -129,6 +136,10 @@
     {
       "month": "Nov",
       "value": 3300
+    },
+    {
+      "month": "Nov",
+      "value": 4300
     }
   ]
 }
