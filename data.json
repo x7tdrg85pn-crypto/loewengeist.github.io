@@ -102,7 +102,15 @@
       "asset": "Bitcoin",
       "amount": 0.026985,
       "price": 1200.00
+    },
+    {
+      "date": "18.12.2026",
+      "type": "Kauf",
+      "asset": "Bitcoin",
+      "amount": 0.026985,
+      "price": 500.00
     }
+    
   ],
   "chartData": [
     {
@@ -138,8 +146,8 @@
       "value": 3300
     },
     {
-      "month": "Nov",
-      "value": 4500
+      "month": "Dez",
+      "value": 5000
     }
   ]
 }
